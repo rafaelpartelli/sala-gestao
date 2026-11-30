@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-11-23T12:58:51-03:00",
+ "gerado_em": "2026-11-30T13:54:23-03:00",
  "paginas": [
   {
    "url": "http://siscebas.saude.gov.br/siscebas/",
-   "verificado_em": "2026-11-23T12:58:02-03:00",
+   "verificado_em": "2026-11-30T13:53:35-03:00",
    "robots": "robots.txt indisponivel (HTTPError)",
    "acessado": true,
    "status": 200,
@@ -14,7 +14,7 @@
   },
   {
    "url": "https://www.gov.br/saude/pt-br/composicao/saes/dcebas",
-   "verificado_em": "2026-11-23T12:58:14-03:00",
+   "verificado_em": "2026-11-30T13:53:47-03:00",
    "robots": "robots.txt indisponivel (URLError)",
    "acessado": false,
    "erro": "URLError",
@@ -22,7 +22,7 @@
   },
   {
    "url": "https://www.gov.br/saude/pt-br/composicao/saes/dcebas/legislacao",
-   "verificado_em": "2026-11-23T12:58:34-03:00",
+   "verificado_em": "2026-11-30T13:54:07-03:00",
    "robots": "robots.txt indisponivel (URLError)",
    "acessado": false,
    "erro": "URLError",
